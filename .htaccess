@@ -1,0 +1,28 @@
+# Violeta Andina — configuración para Hostinger (Apache/LiteSpeed)
+
+# Bloquea el acceso directo a archivos privados
+<FilesMatch "^(config\.php|config\.ejemplo\.php|README\.md|\.gitignore)$">
+  Require all denied
+</FilesMatch>
+
+# Sitio de prueba: si la dirección empieza con "prueba.", Google no lo indexa.
+# En el dominio principal no tiene efecto.
+<IfModule mod_headers.c>
+  SetEnvIf Host "^prueba\." SITIO_PRUEBA
+  Header set X-Robots-Tag "noindex, nofollow" env=SITIO_PRUEBA
+</IfModule>
+
+# Fuerza HTTPS (actívalo cuando el certificado SSL esté listo en hPanel)
+# RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Caché para archivos estáticos
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>

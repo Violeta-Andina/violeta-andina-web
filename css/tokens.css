@@ -1,0 +1,52 @@
+/* Violeta Andina — tokens del design system (generado desde tokens.json). No editar a mano: cambia el design system y vuelve a generar. */
+:root {
+  /* Color */
+  --lavanda-claro-primario: #cdb8e8;
+  --azul-andino-primario: #2a3c90;
+  --durazno: #fac8af;
+  --celeste: #cae6fa;
+  --rosa: #f4dae7;
+  --niebla: #f6f3fd;
+  --azul-electrico: #4992ff;
+  --naranja: #f18149;
+  --noche: #00172e;
+  --violeta-profundo: #2b265c;
+  --blanco: #ffffff;
+  --surface: var(--blanco);
+  --surface-soft: var(--niebla);
+  --surface-brand: var(--rosa);
+  --surface-dark: var(--violeta-profundo);
+  --ink: var(--noche);
+  --ink-secondary: var(--violeta-profundo);
+  --ink-brand: var(--azul-andino-primario);
+  --ink-inverse: var(--blanco);
+  --action: var(--azul-andino-primario);
+  --action-hover: var(--violeta-profundo);
+  --on-action: var(--blanco);
+  --border: var(--lavanda-claro-primario);
+  --border-control: var(--azul-andino-primario);
+  --focus-ring: var(--azul-andino-primario);
+  --focus-ring-inverse: var(--blanco);
+  /* Tipografía */
+  --font-display: "Agrandir", "Open Sans", system-ui, sans-serif;
+  --font-text: "Open Sans", system-ui, sans-serif;
+  /* Espaciado */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-32: 128px;
+  /* Radios */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-pill: 999px;
+  --shadow-card: {'claro': '0 8px 24px rgba(43, 38, 92, 0.08)'};
+  --content-max: 1120px;
+  --text-max: 680px;
+}

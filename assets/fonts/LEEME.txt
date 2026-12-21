@@ -1,0 +1,5 @@
+Coloca aquí los archivos de Agrandir con licencia web:
+- Agrandir-Regular.woff2
+- Agrandir-Regular.woff (opcional)
+
+Mientras no estén, los títulos se muestran en Open Sans.
