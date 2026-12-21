@@ -31,7 +31,6 @@
 - [ ] **Precios:** busca `Desde $XX` en `index.html`.
 - [ ] **Imágenes:** cada bloque `img-slot` es un espacio para una foto. Usa formato WebP de 1600 px de ancho o menos.
 - [ ] **Fotos del equipo:** los bloques `person-photo`.
-- [ ] **Testimonios reales**, con permiso de cada clienta.
 - [ ] **Redes sociales:** cambia los `href="#"` de Instagram, LinkedIn y WhatsApp (WhatsApp: `https://wa.me/569XXXXXXXX`).
 - [ ] **Agrandir:** copia `Agrandir-Regular.woff2` en `assets/fonts/` (necesitas la licencia web).
 - [ ] Revisa las bios de Denise y Melissa.

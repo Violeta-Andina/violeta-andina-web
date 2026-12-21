@@ -196,13 +196,6 @@ a { color: var(--ink-brand); }
 .on-dark { color: var(--ink-inverse); }
 .on-dark :focus-visible, .on-dark:focus-visible { outline-color: var(--focus-ring-inverse); }
 
-/* ---------- Testimonios ---------- */
-.quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
-.quote { display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-6); padding: var(--space-8); background: var(--surface); border-radius: var(--radius-md); }
-.quote p { font-size: 20px; line-height: 32px; }
-.quote figcaption { display: flex; align-items: center; gap: var(--space-3); font-size: 14px; line-height: 22px; color: var(--ink-secondary); }
-.quote figcaption strong { display: block; color: var(--ink); font-weight: 600; }
-
 /* ---------- Preguntas frecuentes ---------- */
 .faq details { border-bottom: 1px solid var(--border); }
 .faq summary { display: flex; justify-content: space-between; align-items: center; gap: var(--space-4); padding: var(--space-6) 0; cursor: pointer; list-style: none; font-family: var(--font-display); font-size: 26px; line-height: 32px; color: var(--ink-brand); }
@@ -274,7 +267,7 @@ a { color: var(--ink-brand); }
   .section, .statement { padding: var(--space-16) 0; }
   .section-head { flex-direction: column; align-items: flex-start; }
   .strip-images { grid-template-columns: repeat(2, 1fr); }
-  .steps, .projects, .problems, .quotes, .team, .contact { grid-template-columns: 1fr; }
+  .steps, .projects, .problems, .team, .contact { grid-template-columns: 1fr; }
   .contact { gap: var(--space-12); }
   .problem { min-height: 300px; }
   .img-tall { min-height: 320px; }
